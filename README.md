@@ -51,4 +51,4 @@ Stopping distance, warning time, detection range, latency and false alarms.
 ## References
 - He, Sun, Tang. Single Image Haze Removal Using Dark Channel Prior. IEEE TPAMI, 2011.
 - He, Sun, Tang. Guided Image Filtering. IEEE TPAMI, 2013.
-- Lee et al. A review on dark channel prior based image dehazing algorithms. EURASIP JIVP, 2016.
+- Lee et al. A review on dark channel prior based image dehazing algorithms. EURASIP JIVP, 2016. 
